@@ -15,6 +15,14 @@ Prepared by Paygatex. Documentation reviewed: **25 December 2026**. The capabili
 
 Use the official website for current onboarding, commercial conditions, and support channels.
 
+## Official channels
+
+The following links are published on the [Paygatex website](https://paygatex.io/):
+
+[Telegram](https://t.me/paygatex_official) · [LinkedIn](https://www.linkedin.com/company/paygatex-io/) · [X](https://x.com/paygatex) · [Facebook](https://facebook.com/paygatex) · [Instagram](https://instagram.com/paygatex) · [YouTube](https://www.youtube.com/@paygatex) · [Medium](https://medium.com/paygatex)
+
+Review profile: [Trustpilot](https://www.trustpilot.com/review/paygatex.io).
+
 ## Documented integration capabilities
 
 | Capability | What the documentation describes | Important condition |

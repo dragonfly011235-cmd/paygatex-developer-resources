@@ -37,4 +37,10 @@ Use the API base URL supplied during onboarding. No API credentials, customer re
 
 Use repository issues for documentation corrections. For onboarding, account questions, or payment investigations, use the support channels linked from the [official Paygatex website](https://paygatex.io/). Never post credentials or live payment data in an issue.
 
+## Follow Paygatex
+
+[Telegram](https://t.me/paygatex_official) · [LinkedIn](https://www.linkedin.com/company/paygatex-io/) · [X](https://x.com/paygatex) · [Facebook](https://facebook.com/paygatex) · [Instagram](https://instagram.com/paygatex) · [YouTube](https://www.youtube.com/@paygatex) · [Medium](https://medium.com/paygatex)
+
+[Paygatex on Trustpilot](https://www.trustpilot.com/review/paygatex.io)
+
 Documentation snapshot: **25 December 2026**. See [changes](CHANGELOG.md). Content and snippets are available under the [MIT license](LICENSE).

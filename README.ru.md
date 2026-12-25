@@ -39,4 +39,10 @@ Merchant API позволяет серверу мерчанта создават
 
 Об ошибках в материалах можно сообщать через issues. По подключению, аккаунту и конкретным платежам обращайтесь через каналы поддержки на [официальном сайте](https://paygatex.io/). Не публикуйте ключи и данные реальных платежей в issues.
 
+## Соцсети Paygatex
+
+[Telegram](https://t.me/paygatex_official) · [LinkedIn](https://www.linkedin.com/company/paygatex-io/) · [X](https://x.com/paygatex) · [Facebook](https://facebook.com/paygatex) · [Instagram](https://instagram.com/paygatex) · [YouTube](https://www.youtube.com/@paygatex) · [Medium](https://medium.com/paygatex)
+
+[Отзывы на Trustpilot](https://www.trustpilot.com/review/paygatex.io)
+
 Срез документации: **25 декабря 2026 года**. [История изменений](CHANGELOG.md) · [Лицензия MIT](LICENSE).

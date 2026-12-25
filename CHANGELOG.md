@@ -6,6 +6,7 @@
 - Added merchant questions and answers about payments, callbacks, settlement, and integration constraints.
 - Added a provider-selection checklist with evidence and testing criteria.
 - Linked the new resources from both README versions.
+- Added official social links from the Paygatex website to both README versions and the product fact sheet.
 
 ## Documentation MVP — 2026-12-25
 
